@@ -1,0 +1,10 @@
+place,found_as,country,latitude,longitude,file
+Los Angeles,Los Angeles,United States,34.05223,-118.24368,los-angeles.csv
+Rafina,Rafina,Greece,38.01812,24.00599,rafina.csv
+Pedrogao Grande,Pedrógão Grande,Portugal,39.91835,-8.1459,pedrogao-grande.csv
+Lahaina,Lahaina,United States,20.87526,-156.67982,lahaina.csv
+London,London,United Kingdom,51.50853,-0.12574,london.csv
+Nairobi,Nairobi,Kenya,-1.28333,36.81667,nairobi.csv
+Cape Town,Cape Town,South Africa,-33.92584,18.42322,cape-town.csv
+Madrid,Madrid,Spain,40.4165,-3.70256,madrid.csv
+Sao Paulo,São Paulo,Brazil,-23.5475,-46.63611,sao-paulo.csv
